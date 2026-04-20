@@ -13,7 +13,7 @@ Opus 4.5 │ ctx █░░░░ 30% │ in:50k out:10k │ $1.23 │ 5hr ░░
 - **Cost** - Session cost in USD
 - **5hr limit** - 5-hour rolling usage (Claude.ai Pro/Max only)
 - **Weekly limit** - 7-day usage (Claude.ai Pro/Max only)
-- **Git branch** - Current branch with dirty indicator
+- **Git branch** - Current branch
 
 ## Requirements
 - Claude Code v2.0+
